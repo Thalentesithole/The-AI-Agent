@@ -1,0 +1,17 @@
+🤖 The AI Chatbot
+
+An interactive AI chatbot built with Streamlit and LangChain, powered by OpenAI models. This project provides a simple web-based interface where users can ask questions and receive intelligent responses in real-time.
+
+🚀 Features
+💬 Real-time chatbot interaction
+🧠 Powered by OpenAI (via LangChain)
+🌐 Simple and clean Streamlit UI
+📜 Chat history display
+⚡ Fast and lightweight setup
+
+🛠️ Tech Stack
+Python
+Streamlit
+LangChain
+OpenAI API
+python-dotenv
